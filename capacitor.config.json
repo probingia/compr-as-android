@@ -1,0 +1,8 @@
+{
+  "appId": "com.compras.app",
+  "appName": "Compr-As",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
